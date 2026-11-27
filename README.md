@@ -1,7 +1,6 @@
 # gitlab-api-lite
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-gitlab-api-lite)](https://pypi.org/project/trysac-gitlab-api-lite/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-gitlab-api-lite)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u254-gitlab-api-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u254-gitlab-api-lite/actions/workflows/ci.yml)
 
 Minimal GitLab REST v4 client over an injected transport: offset and keyset pagination, encoded project paths, RateLimit and Retry-After handling and same-origin next links
@@ -12,10 +11,12 @@ Scripts that read GitLab issues, merge requests or pipelines re-implement the sa
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-gitlab-api-lite
+pip install "git+https://github.com/Trysac/u254-gitlab-api-lite"
 # or
-uv add trysac-gitlab-api-lite
+uv add "git+https://github.com/Trysac/u254-gitlab-api-lite"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
